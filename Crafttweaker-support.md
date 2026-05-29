@@ -11,7 +11,7 @@ import mods.justdirethings.UpgradeStation;
 Goo.addSpread("recipeName", <inputBlock>, <outputBlock>, 凝胶等级(最低), tick);
 Goo.addSpread("recipeName", <inputBlock>, <outputBlock>, 指定凝胶方块, tick);
 ```
-指定4级凝胶合成：
+### 指定凝胶级别：
 #### 列：黑曜石被被4级及以上凝胶感染为煤炭块
 ```zenscript
 Goo.addSpread(
