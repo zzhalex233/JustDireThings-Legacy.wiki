@@ -92,7 +92,7 @@ UpgradeStation.addRecipe("recipeName", <inputItem1>, <inputItem2>, <outputItem>)
 ```zenscript
 UpgradeStation.addRecipe("recipeName", <inputItem1>, <inputItem2>, <inputItem3>, <outputItem>);
 ```
-例：铁剑+铁剑+钻石，合成锋利 I 木棍：
+例：铁剑+铁剑+钻石，合成锋利I木棍：
 ```zenscript
 UpgradeStation.addRecipe(
     "iron_swords_diamond_to_sharpness_stick",
@@ -105,12 +105,15 @@ UpgradeStation.addRecipe(
 ## 移除配方
 ```zenscript
 Goo.removeSpread("recipeName");
+// Goo.removeSpread("raw_blazegold_ore-goospread"); 删除金块→粗烈焰金矿簇
 Goo.removeSpread(<minecraft:obsidian>);
 Goo.removeSpreadTag("logWood");
 
 Goo.removeFluidDrop("recipeName"));
+// Goo.removeFluidDrop("egg_water_to_lava"); 删除刚事例中注册的配方
 Goo.removeFluidDrop(<liquid:water>, <minecraft:egg>);
 
 UpgradeStation.removeRecipe("recipeName"));
+// UpgradeStation.removeRecipe("tier_blazegold_sword")); 删除烈焰金剑升级工作台配方
 UpgradeStation.removeByOutput(<minecraft:stick>);
 ```
