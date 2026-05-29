@@ -22,7 +22,7 @@ Goo.addSpread(
     2400 // 时间/tick
 );
 ```
-指定特定凝胶方块：
+### 指定特定凝胶方块：
 ```zenscript
 Goo.addSpread(
     "bedrock_goo_obsidian_to_coal_block",
